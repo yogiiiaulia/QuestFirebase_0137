@@ -1,4 +1,4 @@
-package com.example.praktikum11
+package com.example.p14
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -8,7 +8,6 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
-import com.example.p14.ui.theme.P14Theme
 import com.example.p14.ui.theme.P14Theme
 import com.example.p14.view.controllNavigasi.DataSiswaApp
 

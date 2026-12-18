@@ -13,7 +13,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.p14"
+        applicationId = "com.company.p14"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
